@@ -193,3 +193,31 @@ Research-only helper: `modules/decision/fox_completion_audit.py`, synthetic regr
 - For CMS Info Systems, TVS Supply Chain Solutions and Ceigall India, use their filings for attributable profits, minority interests, diluted denominator, funding and cash bridge before publishing credible valuation ceilings. Do not re-use the old illustrative bear/base/bull figures as verified targets. Name and date missing data and review deadlines. Treat any published research finding as issuer-specific, not exhaustive market evidence.
 - Follow up from research to definitive bounded-risk EIP/VALUE/SPECIAL SITUATION ADD, numeric ECONOMIC_FAILURE, FATAL_RISK or tracked UNDERWRITING_INCOMPLETE; preserve EIP/10x/portfolio/BESS registries and locked zones.
 - Code repository and scheduled research instructions were updated. CI and live Site/API wiring must be independently verified before claiming deployed capabilities or investment alpha.
+
+## FOX v5.3 — Discovery Efficiency and Decision Closure (2026-11-22; append-only)
+
+**Purpose:** correct a research process that repeatedly produces narrative deep dives without a completed economic conclusion. This amendment is research methodology only, not proof of Site/API/automation deployment, investment alpha, or permission to trade. All older requirements remain effective, including fixed zones, investor transaction validation, portfolio surveillance, EIP/10x registry preservation, permanent BESS coverage, and capital deployment INR 0.
+
+### 1. Two-stage price-to-value funnel
+A. **Independent triage BEFORE anchored names:** actually identify and count issuers from three lanes: (i) adjusted 30–60% drawdown of durable quality, (ii) causal order, volume, commissioning, utilisation or revenue-to-cash improvement before PAT, (iii) debt/asset monetisation and stressed-but-survivable special situations. Record screen universe, issuer names, timestamps and whether the information is primary or secondary. Superinvestor deals must be verified by deal type and actual beneficial participation; famous names alone do not qualify. No fictional comprehensive exchange coverage.
+B. **Quick disqualification:** within the first case pass, derive an explicitly rough **price-implied profit** from market cap and a plausible sector-specific multiple; compare with a conservative historical/segment-normalised owner-profit range. Use unadjusted vs diluted share and lease/debt caveats. A quick screen is NOT a valuation or ADD. A candidate with plausible excess returns advances; one with unsupported heroic earnings is parked as early economic concern, not automatically REJECT.
+C. **Priority complete model:** for up to five best independent leads, retrieve dated official NSE/BSE results and annual reports, build attributable diluted owner earnings (or bank equity/credit returns), owner cash after recurring capex/leases, debt/contingencies/working capital, governance and funding survival. Numerically underwrite bear/base/bull FY27–FY29 returns, weighted expected value, 18% base CAGR, minimum 2:1 asymmetry, reverse implied expectations and 2–4-quarter observable catalysts. Only fully evidenced positive cases become EIP/VALUE/SPECIAL research ADD. If model inputs are missing, log UNDERWRITING_INCOMPLETE and NEVER invent a zone.
+D. **Closure first:** before adding another familiar long-form deep dive, complete or decisively advance the oldest high-priority outstanding case. One dated source download and one clear missing input count as progress only if they materially advance underwriting. Repeated WAIT with identical blockers and no retrieved evidence is a process failure, not due diligence.
+E. **No forced ADD:** quantified ECONOMIC_FAILURE, documented FATAL_RISK, and accountable UNDERWRITING_INCOMPLETE remain permissible outcomes. Report the true denominator of issuers sourced, quick-screened, fully modelled, incomplete >7/>14 days and old non-rallies; do not fabricate hit rates or targets.
+
+### 2. Version-locked research controls
+- Preserve all precommitted fixed ADD zone versions and their historical reference price, date, assumptions, evidence, ceiling, and revisions. A fall below the zone is never by itself a reason to downgrade; immediately re-evaluate with ORIGINAL economic assumptions unless new fundamentals justify a separately recorded change.
+- A zone can emerge from fully diluted verified bear/base/bull underwriting; absence of a pre-locked zone is not a blocker to beginning work.
+- For an active incomplete case, record **first-seen, last substantive review, reviewer/owner, primary evidence URL and date, exact missing numerator/denominator, next observable event, due date, stage, and independent valuation status**.
+- Maintain distinct EIP, 10x, near-ADD, 14-current-plus-2-historical portfolio, and permanent BESS ledgers. Count newly checked vs not-checked separately. A 3-company updater is not whole-universe coverage.
+- Keep private portfolio position sizes out of public repositories. A policy change or successful test does not establish live backend execution.
+- No trades, no orders, no balance changes. **CAPITAL DEPLOYMENT INR 0 without explicit user authorisation.**
+
+### 3. Immediate regression acceptance tests (proposed, not claimed run)
+(1) An excellent issuer with unattractive market cap gets fast documented early economic screen failure.
+(2) A company with negative cash flow but dated recoverable working capital and ample funding remains INVESTIGATE rather than automatically REJECT.
+(3) A cheaper CMP within/under an unchanged locked zone triggers a renewed ADD-or-explain check without moving the zone.
+(4) An incomplete issuer cannot get a made-up fully diluted ceiling.
+(5) Old unresolved cases show first-seen and last-reviewed ageing independently.
+(6) No new research candidate or zero new ADD conceals unchecked portfolio, 10x or BESS members.
+(7) Absent independent price and primary dated filings, source confidence remains secondary/unverified.
